@@ -59,6 +59,15 @@ No. Everything happens on your Android phone.
 
 For a live website with push notifications and ads, see [AppMint](https://smartrixlabs.github.io/appmint/).
 
+
+## Guides
+
+- [Turn AI Chat HTML Code Into an Android APK (Step by Step)](https://smartrixlabs.github.io/free-html-to-apk/guides/ai-chat-html-to-apk.html)
+- [Prepare an HTML App for Google Play: AAB, Icon, Privacy Policy](https://smartrixlabs.github.io/free-html-to-apk/guides/html-app-google-play-aab.html)
+- [HTML to APK Without Android Studio or a PC: Phone-Only Guide](https://smartrixlabs.github.io/free-html-to-apk/guides/html-to-apk-without-android-studio.html)
+- [HTML5 Game to Android APK: Fullscreen, Landscape, Saves](https://smartrixlabs.github.io/free-html-to-apk/guides/html5-game-to-apk.html)
+- [Make an Offline Android App From a ZIP of a Static Website](https://smartrixlabs.github.io/free-html-to-apk/guides/zip-website-to-offline-app.html)
+
 ---
 
 **Keywords:** html to apk, html to apk converter, html5 game to apk, zip to apk, html file to android app, convert html to apk free, offline html app, web to apk
