@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prepare an HTML App for Google Play: AAB, Icon, Privacy Policy</title>
+<meta name="description" content="A general checklist for taking an HTML-based Android app to Google Play: AAB file, signing key, icon, store listing and privacy policy. No approval promises.">
+<meta name="keywords" content="html app google play, aab file android, publish html app play store, android app bundle, play store checklist, privacy policy app, signing key android, upload apk google play">
+<link rel="canonical" href="https://smartrixlabs.github.io/free-html-to-apk/guides/html-app-google-play-aab.html">
+<meta property="og:type" content="article"><meta property="og:title" content="Prepare an HTML App for Google Play: AAB, Icon, Privacy Policy"><meta property="og:description" content="A general checklist for taking an HTML-based Android app to Google Play: AAB file, signing key, icon, store listing and privacy policy. No approval promises.">
+<meta property="og:url" content="https://smartrixlabs.github.io/free-html-to-apk/guides/html-app-google-play-aab.html"><meta property="og:image" content="https://smartrixlabs.github.io/free-html-to-apk/shot-1.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.png">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"Prepare an HTML App for Google Play: AAB, Icon, Privacy Policy","description":"A general checklist for taking an HTML-based Android app to Google Play: AAB file, signing key, icon, store listing and privacy policy. No approval promises.","datePublished":"2026-12-06","dateModified":"2026-12-06","image":"https://smartrixlabs.github.io/free-html-to-apk/shot-1.png","author":{"@type":"Organization","name":"Smartrix Labs","url":"https://github.com/smartrixlabs"},"publisher":{"@type":"Organization","name":"Smartrix Labs"},"mainEntityOfPage":"https://smartrixlabs.github.io/free-html-to-apk/guides/html-app-google-play-aab.html","about":{"@type":"SoftwareApplication","name":"Free HTML to APK","operatingSystem":"Android","url":"https://play.google.com/store/apps/details?id=com.freehtmltoapk"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Free HTML to APK","item":"https://smartrixlabs.github.io/free-html-to-apk/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://smartrixlabs.github.io/free-html-to-apk/guides/"},{"@type":"ListItem","position":3,"name":"Prepare an HTML App for Google Play: AAB, Icon, Privacy Policy","item":"https://smartrixlabs.github.io/free-html-to-apk/guides/html-app-google-play-aab.html"}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Will Google Play accept my HTML app?","acceptedAnswer":{"@type":"Answer","text":"Nobody can guarantee that. Google reviews each app against its policies. A useful, original, honestly described app with a clear privacy policy has the best chance, but the decision is Google's."}},{"@type":"Question","name":"Do I need the AAB or the APK?","acceptedAnswer":{"@type":"Answer","text":"Upload the AAB to Google Play. Use the APK to install and test on your own phone or to share with testers."}},{"@type":"Question","name":"Does the app add a watermark?","acceptedAnswer":{"@type":"Answer","text":"No. Free HTML to APK is free and adds no watermark to your app."}},{"@type":"Question","name":"Do I need a privacy policy for an offline app?","acceptedAnswer":{"@type":"Answer","text":"Often yes, and Google Play asks about data handling for every app. Even if you collect nothing, a short page saying so is a good idea. Check Google's current requirements for your case."}}]}]</script>
+<style>:root{--bg:#0b1220;--card:#121b2e;--text:#e8edf7;--muted:#9fb0cc;--accent:#ff8a1f;--line:#22304d}
+*{box-sizing:border-box}body{margin:0;font:17px/1.7 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text)}
+a{color:var(--accent)}.wrap{max-width:780px;margin:0 auto;padding:0 20px}
+nav.crumb{padding:22px 0 0;font-size:14px;color:var(--muted)}nav.crumb a{color:var(--muted)}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.2;margin:18px 0 10px}.meta{color:var(--muted);font-size:14px;margin-bottom:22px}
+h2{font-size:25px;margin:36px 0 12px}h3{font-size:19px;margin:22px 0 6px}
+.cta{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:26px 0}
+.cta img{width:56px;height:56px;border-radius:14px}.cta p{margin:0;flex:1}.btn{display:inline-block;padding:11px 18px;border-radius:10px;font-weight:700;text-decoration:none;background:var(--accent);color:#0b1220;white-space:nowrap}
+table{width:100%;border-collapse:collapse;margin:12px 0}td,th{padding:9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+code{background:var(--card);padding:2px 6px;border-radius:6px;font-size:.9em}pre{background:var(--card);padding:14px;border-radius:10px;overflow:auto}
+ul.rel{padding-left:20px}ul.rel li{margin:8px 0}.list a.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0;text-decoration:none;color:var(--text)}
+.list a.card b{color:var(--accent);font-size:19px}.list a.card span{display:block;color:var(--muted);font-size:15px;margin-top:4px}
+footer{padding:28px 0 46px;color:var(--muted);font-size:14px;text-align:center;border-top:1px solid var(--line);margin-top:40px}
+@media(max-width:560px){.cta{flex-wrap:wrap}}</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="crumb"><a href="../">Free HTML to APK</a> › <a href="./">Guides</a></nav>
+<article>
+<h1>Prepare an HTML App for Google Play: AAB, Icon, Privacy Policy</h1>
+<div class="meta">By Smartrix Labs · 2026-12-06 · 5 min read</div>
+<div class="cta"><img src="../icon.png" alt="Free HTML to APK icon"><p><b>Free HTML to APK</b> is free on Google Play.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.freehtmltoapk">Get Free HTML to APK</a></div>
+<p>You have an HTML app that runs on your phone as an APK. The next question is whether you can publish it on Google Play. This guide gives a practical checklist for the steps you control: the AAB file, signing, icon, store listing and privacy policy.</p>
+<p>One honest note first. Nobody can promise that Google will approve an app. Review decisions depend on Google's policies at the time, and those policies change. Treat this article as a preparation guide, and always read Google Play's current developer documentation before you submit.</p>
+
+<h2>APK versus AAB</h2>
+<p>An APK is a file you can install directly on a phone. An AAB (Android App Bundle) is the format Google Play asks for when you upload a new app. Google then creates the installable files for each device. <a href="https://play.google.com/store/apps/details?id=com.freehtmltoapk">Free HTML to APK</a> gives you both: a signed APK to test on your own phone, and a Play-ready AAB for the upload.</p>
+
+<h2>Step 1: Make sure the app really works</h2>
+<p>Before you think about the store, test the APK properly:</p>
+<ul>
+<li>Open it with airplane mode on, to confirm it works offline.</li>
+<li>Rotate the phone and check that the layout behaves, or lock the orientation you want.</li>
+<li>Tap every button and link. Look for dead ends and blank pages.</li>
+<li>Close the app and reopen it. Check that saved data (localStorage) is still there.</li>
+<li>Test on a second phone if you can, ideally with a different screen size.</li>
+</ul>
+<p>Fix path and file-name issues now. Typical ones are root-style paths, wrong letter case such as <code>Logo.png</code> against <code>logo.png</code>, and libraries loaded from a CDN that fail without internet.</p>
+
+<h2>Step 2: Offer something worth installing</h2>
+<p>Google Play is not a place for a bare web page with an icon. A single static screen with no function is the kind of app that can have trouble with store policies on minimum functionality and spam. Ask yourself:</p>
+<ul>
+<li>Does the app do something useful on its own, such as a tool, a game, a guide or a tracker?</li>
+<li>Is the content yours, or do you have permission to use it?</li>
+<li>Would a user understand what it does from the first screen?</li>
+</ul>
+<p>If the answer to any of these is no, improve the app before you publish.</p>
+
+<h2>Step 3: Keep your signing key safe</h2>
+<p>Every Android app is signed with a key. Free HTML to APK signs your build, and the AAB is signed with your own key so you can publish updates later. Updates must be signed by the same key, or Android and Google Play will not treat them as the same app.</p>
+<p>Make a backup of your key in a safe place, and do not share it. If you lose it, you may not be able to publish updates to the same app. Read Google's guidance about Play App Signing and upload keys, because the exact setup is controlled by Google and can change.</p>
+
+<h2>Step 4: Prepare your store assets</h2>
+<p>You will usually need to prepare:</p>
+<ul>
+<li><strong>App icon.</strong> A sharp square image. Avoid tiny text. Google lists the exact size and format in its help pages.</li>
+<li><strong>Feature graphic.</strong> A wide banner image shown on your listing.</li>
+<li><strong>Screenshots.</strong> Take real screenshots from your phone. Show what the app actually does, and do not show features it lacks.</li>
+<li><strong>Short and full description.</strong> Write in plain language. Describe real features and avoid stuffing keywords or making claims you cannot support.</li>
+<li><strong>App name.</strong> Keep it accurate. Do not use another brand's name unless you own the rights.</li>
+</ul>
+
+<h2>Step 5: Write a privacy policy</h2>
+<p>Many apps need a privacy policy, and Google Play asks you to declare how your app handles data. Even a simple offline app should say clearly what it does and does not collect. A basic policy should cover:</p>
+<ul>
+<li>What data the app collects, if any. If it collects nothing and only stores things on the device, say so.</li>
+<li>Whether anything is sent to a server, and why.</li>
+<li>Whether you use ads, analytics or other services that collect data.</li>
+<li>How a user can contact you.</li>
+</ul>
+<p>Publish the policy on a public web page and give Google that address. Keep it in step with what the app really does. If your HTML app loads outside scripts or analytics, you must include them in your data answers and your policy.</p>
+
+<h2>Step 6: Fill in the Play Console forms honestly</h2>
+<p>You will create a developer account with Google and complete forms about content rating, target audience, data safety and ads. Answer them truthfully. A wrong answer, such as claiming you collect no data when a script does, is a common reason for problems later. Account requirements, fees and testing rules for new developer accounts are set by Google, so check the current terms on their site.</p>
+
+<h2>Step 7: Upload the AAB and test first</h2>
+<ol>
+<li>Create the app in Play Console and fill in the listing.</li>
+<li>Upload the AAB to a testing track first, if one is available to you.</li>
+<li>Install it from the test link on a real phone and check it again.</li>
+<li>When you are happy, submit it for review and wait for Google's response.</li>
+</ol>
+
+<h2>Common mistakes to avoid</h2>
+<ul>
+<li>Uploading an app that depends on a website that is not yours or that you lack the right to wrap.</li>
+<li>Copying another developer's game or app and re-uploading it.</li>
+<li>Screenshots or descriptions that promise features the app does not have.</li>
+<li>Leaving out ads or tracking in the data answers.</li>
+<li>Losing the signing key.</li>
+</ul>
+
+<p>Start your build with <a href="https://play.google.com/store/apps/details?id=com.freehtmltoapk">Free HTML to APK on Google Play</a>, and keep your testing APK separate from the version you upload.</p>
+
+<h2>FAQ</h2>
+<h3>Will Google Play accept my HTML app?</h3>
+<p>Nobody can guarantee that. Google reviews each app against its policies. A useful, original, honestly described app with a clear privacy policy has the best chance, but the decision is Google's.</p>
+<h3>Do I need the AAB or the APK?</h3>
+<p>Upload the AAB to Google Play. Use the APK to install and test on your own phone or to share with testers.</p>
+<h3>Does the app add a watermark?</h3>
+<p>No. Free HTML to APK is free and adds no watermark to your app.</p>
+<h3>Do I need a privacy policy for an offline app?</h3>
+<p>Often yes, and Google Play asks about data handling for every app. Even if you collect nothing, a short page saying so is a good idea. Check Google's current requirements for your case.</p>
+<div class="cta"><img src="../icon.png" alt="Free HTML to APK icon"><p><b>Free HTML to APK</b> is free on Google Play.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.freehtmltoapk">Get Free HTML to APK</a></div>
+</article>
+<section><h2>More Free HTML to APK guides</h2><ul class="rel"><li><a href="ai-chat-html-to-apk.html">Turn AI Chat HTML Code Into an Android APK (Step by Step)</a></li><li><a href="html-to-apk-without-android-studio.html">HTML to APK Without Android Studio or a PC: Phone-Only Guide</a></li><li><a href="html5-game-to-apk.html">HTML5 Game to Android APK: Fullscreen, Landscape, Saves</a></li><li><a href="zip-website-to-offline-app.html">Make an Offline Android App From a ZIP of a Static Website</a></li></ul><p><a href="../">Free HTML to APK home</a></p></section>
+</div>
+<footer class="wrap">Made by <a href="https://github.com/smartrixlabs">Smartrix Labs</a> · <a href="https://smartrixlabs.github.io/appmint/">AppMint</a> · <a href="https://smartrixlabs.github.io/free-html-to-apk/">Free HTML to APK</a> · <a href="https://smartrixlabs.github.io/fireadmin/">FireAdmin</a> · <a href="https://smartrixlabs.github.io/pooldrive/">PoolDrive</a></footer>
+</body>
+</html>

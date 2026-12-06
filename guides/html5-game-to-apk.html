@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HTML5 Game to Android APK: Fullscreen, Landscape, Saves</title>
+<meta name="description" content="Convert an HTML5 canvas or WebGL game into an Android APK. Set landscape and fullscreen, keep high scores with localStorage, and fix common issues.">
+<meta name="keywords" content="html5 game to apk, canvas game to android, webgl game apk, javascript game to android app, phaser game to apk, landscape fullscreen game app, localstorage game save, html game apk">
+<link rel="canonical" href="https://smartrixlabs.github.io/free-html-to-apk/guides/html5-game-to-apk.html">
+<meta property="og:type" content="article"><meta property="og:title" content="HTML5 Game to Android APK: Fullscreen, Landscape, Saves"><meta property="og:description" content="Convert an HTML5 canvas or WebGL game into an Android APK. Set landscape and fullscreen, keep high scores with localStorage, and fix common issues.">
+<meta property="og:url" content="https://smartrixlabs.github.io/free-html-to-apk/guides/html5-game-to-apk.html"><meta property="og:image" content="https://smartrixlabs.github.io/free-html-to-apk/shot-1.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.png">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"HTML5 Game to Android APK: Fullscreen, Landscape, Saves","description":"Convert an HTML5 canvas or WebGL game into an Android APK. Set landscape and fullscreen, keep high scores with localStorage, and fix common issues.","datePublished":"2026-12-06","dateModified":"2026-12-06","image":"https://smartrixlabs.github.io/free-html-to-apk/shot-1.png","author":{"@type":"Organization","name":"Smartrix Labs","url":"https://github.com/smartrixlabs"},"publisher":{"@type":"Organization","name":"Smartrix Labs"},"mainEntityOfPage":"https://smartrixlabs.github.io/free-html-to-apk/guides/html5-game-to-apk.html","about":{"@type":"SoftwareApplication","name":"Free HTML to APK","operatingSystem":"Android","url":"https://play.google.com/store/apps/details?id=com.freehtmltoapk"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Free HTML to APK","item":"https://smartrixlabs.github.io/free-html-to-apk/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://smartrixlabs.github.io/free-html-to-apk/guides/"},{"@type":"ListItem","position":3,"name":"HTML5 Game to Android APK: Fullscreen, Landscape, Saves","item":"https://smartrixlabs.github.io/free-html-to-apk/guides/html5-game-to-apk.html"}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which kinds of games work?","acceptedAnswer":{"@type":"Answer","text":"Games made with HTML, CSS and JavaScript, including canvas and WebGL games. Engines that output a normal HTML folder can be zipped and built the same way."}},{"@type":"Question","name":"Will the game work without internet?","acceptedAnswer":{"@type":"Answer","text":"Yes, as long as every asset is inside your project. The files are packaged in the APK."}},{"@type":"Question","name":"Can I lock the game to landscape?","acceptedAnswer":{"@type":"Answer","text":"Yes. Landscape and fullscreen are options you choose before building."}},{"@type":"Question","name":"Is the app free, with no watermark?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free HTML to APK is free and does not add a watermark to your game."}}]}]</script>
+<style>:root{--bg:#0b1220;--card:#121b2e;--text:#e8edf7;--muted:#9fb0cc;--accent:#ff8a1f;--line:#22304d}
+*{box-sizing:border-box}body{margin:0;font:17px/1.7 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text)}
+a{color:var(--accent)}.wrap{max-width:780px;margin:0 auto;padding:0 20px}
+nav.crumb{padding:22px 0 0;font-size:14px;color:var(--muted)}nav.crumb a{color:var(--muted)}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.2;margin:18px 0 10px}.meta{color:var(--muted);font-size:14px;margin-bottom:22px}
+h2{font-size:25px;margin:36px 0 12px}h3{font-size:19px;margin:22px 0 6px}
+.cta{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:26px 0}
+.cta img{width:56px;height:56px;border-radius:14px}.cta p{margin:0;flex:1}.btn{display:inline-block;padding:11px 18px;border-radius:10px;font-weight:700;text-decoration:none;background:var(--accent);color:#0b1220;white-space:nowrap}
+table{width:100%;border-collapse:collapse;margin:12px 0}td,th{padding:9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+code{background:var(--card);padding:2px 6px;border-radius:6px;font-size:.9em}pre{background:var(--card);padding:14px;border-radius:10px;overflow:auto}
+ul.rel{padding-left:20px}ul.rel li{margin:8px 0}.list a.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0;text-decoration:none;color:var(--text)}
+.list a.card b{color:var(--accent);font-size:19px}.list a.card span{display:block;color:var(--muted);font-size:15px;margin-top:4px}
+footer{padding:28px 0 46px;color:var(--muted);font-size:14px;text-align:center;border-top:1px solid var(--line);margin-top:40px}
+@media(max-width:560px){.cta{flex-wrap:wrap}}</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="crumb"><a href="../">Free HTML to APK</a> › <a href="./">Guides</a></nav>
+<article>
+<h1>HTML5 Game to Android APK: Fullscreen, Landscape, Saves</h1>
+<div class="meta">By Smartrix Labs · 2026-12-06 · 4 min read</div>
+<div class="cta"><img src="../icon.png" alt="Free HTML to APK icon"><p><b>Free HTML to APK</b> is free on Google Play.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.freehtmltoapk">Get Free HTML to APK</a></div>
+<p>You built a game with HTML, CSS and JavaScript, and it runs well in a desktop browser. Now you want it on a phone as a proper app: its own icon, no browser bar, landscape screen, and it works on a train with no signal. That is what turning an HTML5 game into an APK does.</p>
+<p>This guide walks through it with <a href="https://play.google.com/store/apps/details?id=com.freehtmltoapk">Free HTML to APK</a>, which supports HTML, CSS, JavaScript, localStorage, canvas and WebGL. It covers the settings games need, how to keep scores, and the mistakes that cause a black screen.</p>
+
+<h2>Prepare your game files</h2>
+<p>Most HTML5 games are a folder with an <code>index.html</code>, some scripts, and images or sounds. Check these points before you build:</p>
+<ul>
+<li>The entry page is called <code>index.html</code> and sits at the top level of the folder.</li>
+<li>Every asset is inside the folder. Nothing should point to a path on your computer such as <code>C:\Games\...</code>.</li>
+<li>Paths are relative, for example <code>assets/hero.png</code>, not <code>/assets/hero.png</code> and not a full web address.</li>
+<li>Letter case matches exactly. Android file systems treat <code>Hero.png</code> and <code>hero.png</code> as different files. A game that works on Windows can break on a phone for this reason alone.</li>
+</ul>
+<p>If your game is one file with everything inside it, you can paste the HTML directly. For a folder, compress it to a ZIP so that <code>index.html</code> is at the top level of the ZIP, not inside an extra sub-folder.</p>
+
+<h2>Make the game fit a phone screen</h2>
+<p>Add the viewport tag to the <code>&lt;head&gt;</code>:</p>
+<p><code>&lt;meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no"&gt;</code></p>
+<p>Then size your canvas to the window rather than to a fixed number of pixels. A simple approach is to set the canvas width and height from <code>window.innerWidth</code> and <code>window.innerHeight</code>, and update them on the <code>resize</code> event. If your game has a fixed design size, scale it to fit while keeping the aspect ratio, and fill the rest with a background colour.</p>
+<p>Touch matters more than the keyboard. Add <code>touchstart</code> and <code>touchend</code> (or pointer events) next to your mouse and key handlers. On-screen buttons for left, right and jump are usually needed for platformers.</p>
+<p>To stop the page from scrolling or selecting text while someone plays, set <code>touch-action: none</code> and <code>user-select: none</code> on the game container in CSS.</p>
+
+<h2>Build the APK</h2>
+<ol>
+<li>Open Free HTML to APK.</li>
+<li>Choose the ZIP of your game, or pick your single <code>.html</code> file.</li>
+<li>Enter the app name and pick an icon. A simple, high-contrast icon is easier to recognise on a crowded home screen.</li>
+<li>Turn on <strong>landscape</strong> if the game is wide, and <strong>fullscreen</strong> so the status bar does not cover the playfield.</li>
+<li>Tap <strong>Build</strong> and install the APK on your phone.</li>
+</ol>
+<p>The game is packaged inside the APK, so it runs offline. There is no watermark.</p>
+
+<h2>Saving progress with localStorage</h2>
+<p>Scores, unlocked levels and settings can be stored in <code>localStorage</code>, which the app supports. A minimal pattern looks like this:</p>
+<p><code>localStorage.setItem("best", String(score));</code><br><code>const best = Number(localStorage.getItem("best") || 0);</code></p>
+<p>Some practical habits:</p>
+<ul>
+<li>Save when something meaningful changes (level complete, new high score), not on every animation frame.</li>
+<li>Store one JSON object under one key, for example <code>JSON.stringify(saveData)</code>, and give it a version number so you can change its shape later.</li>
+<li>Wrap reading in a try/catch, and fall back to a fresh save if the stored text is damaged.</li>
+<li>Remember that saved data belongs to the installed app. If someone uninstalls it, the save goes with it.</li>
+</ul>
+
+<h2>Sound on mobile</h2>
+<p>Phones usually block audio until the player has touched the screen. Start your music after the first tap, for example when the player presses a Play button. If you use the Web Audio API, call <code>audioContext.resume()</code> inside that tap handler. Without it, a game can look fine and stay silent.</p>
+
+<h2>Common problems and fixes</h2>
+<h3>Black or blank screen on launch</h3>
+<p>Usually a file path error. Check that <code>index.html</code> is at the top of your ZIP, that script and image paths are relative, and that the letter case matches. Open the browser console on your computer, load the game from a plain folder, and fix any "404" or "not found" messages.</p>
+<h3>Works on Wi-Fi, fails offline</h3>
+<p>Your game loads a library or font from a CDN. Download the file, put it in the project folder, and point to it with a relative path. This includes game libraries, web fonts and sound files hosted elsewhere.</p>
+<h3>Images load but look blurry</h3>
+<p>Phone screens have a high pixel density. Scale the canvas drawing buffer by <code>window.devicePixelRatio</code> and keep its CSS size the same. Turn off image smoothing for pixel art.</p>
+<h3>Game runs slowly</h3>
+<p>Reduce the canvas resolution, reuse objects instead of creating new ones every frame, and avoid heavy work inside the draw loop. Test on a mid-range phone rather than only your fastest device.</p>
+<h3>Wrong orientation</h3>
+<p>Set landscape in the build options. If the game still looks rotated, check that your own code does not assume a taller-than-wide window.</p>
+
+<h2>Before you share it</h2>
+<p>Play for ten minutes in airplane mode. Close the app, reopen it, and check that scores and progress remain. If you plan to put the game on Google Play, you will also need the AAB file the app can produce and a privacy policy; see Google's current rules, because acceptance is always their decision.</p>
+<p>Ready to try? Get <a href="https://play.google.com/store/apps/details?id=com.freehtmltoapk">Free HTML to APK on Google Play</a>.</p>
+
+<h2>FAQ</h2>
+<h3>Which kinds of games work?</h3>
+<p>Games made with HTML, CSS and JavaScript, including canvas and WebGL games. Engines that output a normal HTML folder can be zipped and built the same way.</p>
+<h3>Will the game work without internet?</h3>
+<p>Yes, as long as every asset is inside your project. The files are packaged in the APK.</p>
+<h3>Can I lock the game to landscape?</h3>
+<p>Yes. Landscape and fullscreen are options you choose before building.</p>
+<h3>Is the app free, with no watermark?</h3>
+<p>Yes. Free HTML to APK is free and does not add a watermark to your game.</p>
+<div class="cta"><img src="../icon.png" alt="Free HTML to APK icon"><p><b>Free HTML to APK</b> is free on Google Play.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.freehtmltoapk">Get Free HTML to APK</a></div>
+</article>
+<section><h2>More Free HTML to APK guides</h2><ul class="rel"><li><a href="ai-chat-html-to-apk.html">Turn AI Chat HTML Code Into an Android APK (Step by Step)</a></li><li><a href="html-app-google-play-aab.html">Prepare an HTML App for Google Play: AAB, Icon, Privacy Policy</a></li><li><a href="html-to-apk-without-android-studio.html">HTML to APK Without Android Studio or a PC: Phone-Only Guide</a></li><li><a href="zip-website-to-offline-app.html">Make an Offline Android App From a ZIP of a Static Website</a></li></ul><p><a href="../">Free HTML to APK home</a></p></section>
+</div>
+<footer class="wrap">Made by <a href="https://github.com/smartrixlabs">Smartrix Labs</a> · <a href="https://smartrixlabs.github.io/appmint/">AppMint</a> · <a href="https://smartrixlabs.github.io/free-html-to-apk/">Free HTML to APK</a> · <a href="https://smartrixlabs.github.io/fireadmin/">FireAdmin</a> · <a href="https://smartrixlabs.github.io/pooldrive/">PoolDrive</a></footer>
+</body>
+</html>
